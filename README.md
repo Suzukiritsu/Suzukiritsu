@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Suzukiritsu 👋
 
-<!--
-**Suzukiritsu/Suzukiritsu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently on a **Gap Year**, focusing on mathematical research and competition coaching.
 
-Here are some ideas to get you started:
+### 🎓 Education
+- **London School of Economics and Political Science (LSE)**  
+  BSc Financial Mathematics and Statistics | Class of 2029
+- **Beijing National Day School (BNDS)**  
+  High School Diploma | Class of 2025
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects & Experience
+- **Teaching Assistant**: Mentoring students for BMO/AMC and high-level math competitions.
+- **The Oxford Plan**: Systematizing advanced mathematics resources and building LaTeX-based question banks.
+
+### 🛠️ Technical Skills
+- **Typesetting**: LaTeX (Academic papers, textbooks, and handouts).
+- **Tools**: Obsidian, Overleaf, Python.
+
+---
+📫 How to reach me: [zefan0908@gmail.com]
