@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400">
+<text x="96" y="196" font-family="-apple-system, 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="300" letter-spacing="-1.5" fill="#E6EDF3">Zefan Qi</text>
+<text x="100" y="258" font-family="-apple-system, 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="400" letter-spacing="0.4" fill="#9198A1">Mathematics · London School of Economics</text>
+<line x1="1166.0" y1="354.5" x2="1256.5" y2="264.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="354.5" x2="1166.0" y2="226.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="354.5" x2="1075.5" y2="264.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1294.0" y1="354.5" x2="1294.0" y2="226.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1294.0" y1="354.5" x2="1203.5" y2="264.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1256.5" y1="264.0" x2="1384.5" y2="264.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1256.5" y1="264.0" x2="1256.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1256.5" y1="264.0" x2="1166.0" y2="173.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1384.5" y1="264.0" x2="1294.0" y2="173.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="226.5" x2="1294.0" y2="226.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="226.5" x2="1256.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="226.5" x2="1075.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1294.0" y1="226.5" x2="1384.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1294.0" y1="226.5" x2="1203.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1384.5" y1="136.0" x2="1294.0" y2="45.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1075.5" y1="264.0" x2="1203.5" y2="264.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1075.5" y1="264.0" x2="1166.0" y2="173.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1075.5" y1="264.0" x2="1075.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1203.5" y1="264.0" x2="1294.0" y2="173.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1203.5" y1="264.0" x2="1203.5" y2="136.0" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="173.5" x2="1294.0" y2="173.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="173.5" x2="1166.0" y2="45.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1294.0" y1="173.5" x2="1294.0" y2="45.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1203.5" y1="136.0" x2="1294.0" y2="45.5" stroke="#30363D" stroke-width="1.6"/>
+<line x1="1166.0" y1="45.5" x2="1294.0" y2="45.5" stroke="#30363D" stroke-width="1.6"/>
+<polyline points="1166.0,354.5 1294.0,354.5 1384.5,264.0 1384.5,136.0 1256.5,136.0 1166.0,45.5 1075.5,136.0 1203.5,136.0" fill="none" stroke="#F0855E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1166.0" cy="354.5" r="5.6" fill="#F0855E"/>
+<circle cx="1294.0" cy="354.5" r="5.6" fill="#F0855E"/>
+<circle cx="1256.5" cy="264.0" r="3.6" fill="#4A525C"/>
+<circle cx="1384.5" cy="264.0" r="5.6" fill="#F0855E"/>
+<circle cx="1166.0" cy="226.5" r="3.6" fill="#4A525C"/>
+<circle cx="1294.0" cy="226.5" r="3.6" fill="#4A525C"/>
+<circle cx="1256.5" cy="136.0" r="5.6" fill="#F0855E"/>
+<circle cx="1384.5" cy="136.0" r="5.6" fill="#F0855E"/>
+<circle cx="1075.5" cy="264.0" r="3.6" fill="#4A525C"/>
+<circle cx="1203.5" cy="264.0" r="3.6" fill="#4A525C"/>
+<circle cx="1166.0" cy="173.5" r="3.6" fill="#4A525C"/>
+<circle cx="1294.0" cy="173.5" r="3.6" fill="#4A525C"/>
+<circle cx="1075.5" cy="136.0" r="5.6" fill="#F0855E"/>
+<circle cx="1203.5" cy="136.0" r="5.6" fill="#F0855E"/>
+<circle cx="1166.0" cy="45.5" r="5.6" fill="#F0855E"/>
+<circle cx="1294.0" cy="45.5" r="3.6" fill="#4A525C"/>
+</svg>
